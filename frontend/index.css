@@ -5,7 +5,21 @@
     width:400px;
     border-radius:50px;
     overflow:hidden;
+    text-align:center;
+    margin-left:auto;
+    margin-right:auto;
 }
 .card img{
     width:100%;
+}
+.card button{
+    padding:10px;
+    width: 50%;
+    margin-bottom:15px;
+    border-radius: 25px;
+}
+.card button:hover{
+    background-color: rgb(237, 185, 108);
+    cursor: pointer;
+
 }
