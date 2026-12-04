@@ -23,3 +23,22 @@
     cursor: pointer;
 
 }
+.navbar{
+    border:2px solid black;
+    background-color:rgb(173, 173, 45);
+    padding:15px;
+    text-align:center;
+    margin-bottom:80px;  
+}
+.navbar a{
+    text-decoration:none;
+    color:black;
+    font-size:15px;
+    padding:15px;
+}
+.navbar a:hover{
+    background-color:rgb(101, 71, 26);
+}
+body{
+    margin:0px;
+}
